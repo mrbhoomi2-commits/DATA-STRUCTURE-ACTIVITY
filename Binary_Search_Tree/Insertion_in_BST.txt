@@ -1,0 +1,73 @@
+
+1. PROBLEM STATEMENT:
+
+Write a C program to create a Binary Search Tree (BST) and insert elements into it. If the element is smaller than the root node, insert it into the left subtree. If the element is greater than the root node, insert it into the right subtree. Display the elements using inorder traversal.
+
+2. ALGORITHM:
+
+Step 1: Start.
+Step 2: Define a node structure containing data, left pointer, and right pointer.
+Step 3: Initialize the root as NULL.
+Step 4: Read the number of elements.
+Step 5: Read each element.
+Step 6: If the root is NULL, create a new node and make it the root.
+Step 7: If the element is smaller than the root data, insert it into the left subtree.
+Step 8: If the element is greater than the root data, insert it into the right subtree.
+Step 9: Repeat the insertion process until all elements are inserted.
+Step 10: Perform inorder traversal of the BST.
+Step 11: Display the elements.
+Step 12: Stop.
+
+3. SAMPLE INPUT:
+
+Enter number of nodes: 5
+Enter element: 50
+Enter element: 30
+Enter element: 70
+Enter element: 20
+Enter element: 40
+
+4. SAMPLE OUTPUT:
+
+Inorder traversal of BST: 20 30 40 50 70
+
+5. TEST CASES:
+
+Test Case 1: Insertion of elements
+
+Input:
+Number of nodes: 5
+Elements: 50 30 70 20 40
+
+Expected Output:
+20 30 40 50 70
+
+Test Case 2: Insertion in ascending order
+
+Input:
+Number of nodes: 4
+Elements: 10 20 30 40
+
+Expected Output:
+10 20 30 40
+
+Test Case 3: Insertion in descending order
+
+Input:
+Number of nodes: 4
+Elements: 40 30 20 10
+
+Expected Output:
+10 20 30 40
+
+6. TIME COMPLEXITY:
+
+Best Case: O(log n) - When the BST is balanced.
+
+Average Case: O(log n) - For a reasonably balanced BST.
+
+Worst Case: O(n) - When the BST is skewed.
+
+7. SPACE COMPLEXITY:
+
+O(h) - Due to recursive function calls, where h is the height of the BST.

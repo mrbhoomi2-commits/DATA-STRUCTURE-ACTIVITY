@@ -1,0 +1,79 @@
+
+Problem Statement:
+
+Write a C program to perform Breadth First Search (BFS) traversal of a graph using an adjacency matrix and queue.
+
+Algorithm:
+
+1. Start.
+2. Read the number of vertices.
+3. Read the adjacency matrix of the graph.
+4. Read the starting vertex.
+5. Mark the starting vertex as visited.
+6. Insert the starting vertex into the queue.
+7. Delete a vertex from the queue and print it.
+8. Visit all its adjacent unvisited vertices.
+9. Mark them as visited and insert them into the queue.
+10. Repeat until the queue becomes empty.
+11. Stop.
+
+Sample Input:
+
+Enter number of vertices: 4
+
+Enter adjacency matrix:
+0 1 1 0
+1 0 0 1
+1 0 0 1
+0 1 1 0
+
+Enter starting vertex: 0
+
+Sample Output:
+
+BFS Traversal: 0 1 2 3
+
+Test Cases:
+
+Test Case 1:
+
+Input:
+Number of vertices: 4
+Starting vertex: 0
+
+Output:
+0 1 2 3
+
+Test Case 2:
+
+Input:
+Number of vertices: 3
+Adjacency matrix:
+0 1 0
+1 0 1
+0 1 0
+Starting vertex: 0
+
+Output:
+0 1 2
+
+Test Case 3:
+
+Input:
+Number of vertices: 3
+Adjacency matrix:
+0 1 0
+1 0 0
+0 0 0
+Starting vertex: 0
+
+Output:
+0 1
+
+Time Complexity:
+
+O(V²), where V is the number of vertices, when an adjacency matrix is used.
+
+Space Complexity:
+
+O(V²) for the adjacency matrix and O(V) for the queue and visited array.

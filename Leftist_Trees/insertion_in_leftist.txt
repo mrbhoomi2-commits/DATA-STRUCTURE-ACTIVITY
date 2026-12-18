@@ -1,0 +1,64 @@
+
+Problem Statement:
+
+Write a C program to perform insertion in a leftist heap while maintaining the leftist heap property.
+
+Algorithm:
+
+1. Start.
+2. Create an empty leftist heap.
+3. Read the number of elements.
+4. Read an element to be inserted.
+5. Create a new node with the given element.
+6. Merge the new node with the existing heap.
+7. Compare the root values and select the smaller root.
+8. Recursively merge the right subtree with the other heap.
+9. If the NPL of the left child is smaller than the NPL of the right child, swap the children.
+10. Update the NPL of the root.
+11. Repeat until all elements are inserted.
+12. Display the heap using inorder traversal.
+13. Stop.
+
+Sample Input:
+
+Enter number of elements: 5
+Enter elements:
+10 20 5 30 15
+
+Sample Output:
+
+Inorder Traversal: 30 5 15 10 20
+
+Test Cases:
+
+Test Case 1:
+
+Input:
+10 20 5
+
+Output:
+Inorder Traversal: 20 5 10
+
+Test Case 2:
+
+Input:
+15 25 10 30
+
+Output:
+Inorder Traversal: 25 10 30 15
+
+Test Case 3:
+
+Input:
+5 10 15
+
+Output:
+Inorder Traversal: 10 15 5
+
+Time Complexity:
+
+O(log n) for insertion in a leftist heap, where n is the number of nodes.
+
+Space Complexity:
+
+O(log n) auxiliary space for recursive merging in a leftist heap.

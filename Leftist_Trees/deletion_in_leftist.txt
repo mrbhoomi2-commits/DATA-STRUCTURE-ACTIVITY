@@ -1,0 +1,68 @@
+
+Problem Statement:
+
+Write a C program to delete the minimum element from a leftist heap while maintaining the leftist heap property.
+
+Algorithm:
+
+1. Start.
+2. Create an empty leftist heap.
+3. Read the number of elements.
+4. Insert all elements into the leftist heap.
+5. Check whether the heap is empty.
+6. If the heap is empty, display an appropriate message.
+7. Otherwise, store the root node temporarily.
+8. Display the minimum element present at the root.
+9. Merge the left and right subtrees of the root.
+10. Update the root with the merged heap.
+11. Free the deleted root node.
+12. Display the remaining heap using inorder traversal.
+13. Stop.
+
+Sample Input:
+
+Enter number of elements: 5
+Enter elements:
+10 20 5 30 15
+
+Sample Output:
+
+Deleted minimum element: 5
+Inorder Traversal after deletion: 20 10 30 15
+
+Test Cases:
+
+Test Case 1:
+
+Input:
+10 20 5
+
+Output:
+Deleted minimum element: 5
+Inorder Traversal after deletion: 20 10
+
+Test Case 2:
+
+Input:
+15 25 10 30
+
+Output:
+Deleted minimum element: 10
+Inorder Traversal after deletion: 25 15 30
+
+Test Case 3:
+
+Input:
+5 10 15
+
+Output:
+Deleted minimum element: 5
+Inorder Traversal after deletion: 15 10
+
+Time Complexity:
+
+O(log n) for deletion of the minimum element in a leftist heap, where n is the number of nodes.
+
+Space Complexity:
+
+O(log n) auxiliary space for recursive merging.

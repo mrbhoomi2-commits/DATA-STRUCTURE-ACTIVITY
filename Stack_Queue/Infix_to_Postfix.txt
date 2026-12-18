@@ -1,0 +1,51 @@
+
+1. PROBLEM STATEMENT:
+
+Write a C program to convert an infix expression into a postfix expression using a stack. In an infix expression, operators are written between operands, whereas in a postfix expression, operators are written after operands.
+
+2. ALGORITHM:
+
+Step 1: Start.
+Step 2: Read the infix expression.
+Step 3: Initialize an empty stack.
+Step 4: Scan the expression from left to right.
+Step 5: If the character is an operand, add it to the postfix expression.
+Step 6: If the character is '(', push it onto the stack.
+Step 7: If the character is ')', pop operators until '(' is found.
+Step 8: If the character is an operator, check its precedence and pop higher or equal precedence operators from the stack, except for the operator '^'.
+Step 9: Push the current operator onto the stack.
+Step 10: Repeat until the entire expression is scanned.
+Step 11: Pop all remaining operators from the stack and add them to the postfix expression.
+Step 12: Display the postfix expression.
+Step 13: Stop.
+
+3. SAMPLE INPUT:
+
+A+B*C
+
+4. SAMPLE OUTPUT:
+
+Enter infix expression: A+B*C
+Postfix expression: ABC*+
+
+5. TEST CASES:
+
+Test Case 1:
+Input: A+B
+Expected Output: AB+
+
+Test Case 2:
+Input: A+B*C
+Expected Output: ABC*+
+
+Test Case 3:
+Input: (A+B)*C
+Expected Output: AB+C*
+
+6. TIME COMPLEXITY:
+
+O(n) - Each character in the expression is processed a constant number of times.
+
+7. SPACE COMPLEXITY:
+
+O(n) - Additional memory is required for the stack and postfix expression.

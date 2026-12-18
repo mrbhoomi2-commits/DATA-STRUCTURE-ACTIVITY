@@ -1,0 +1,80 @@
+
+Problem Statement:
+
+Write a C program to implement quadratic probing in hashing to resolve collisions while inserting elements into a hash table.
+
+Algorithm:
+
+1. Start.
+2. Initialize all hash table locations to -1.
+3. Read the number of elements.
+4. Read the elements one by one.
+5. Calculate the initial hash index using the hash function.
+6. Check whether the calculated location is empty.
+7. If empty, insert the element.
+8. If occupied, calculate the next index using quadratic probing.
+9. Repeat until an empty location is found or all possible attempts are completed.
+10. Display the hash table.
+11. Stop.
+
+Sample Input:
+
+Enter number of elements: 5
+Enter elements:
+23 43 13 27 37
+
+Sample Output:
+
+Hash Table:
+0 --> Empty
+1 --> Empty
+2 --> Empty
+3 --> 23
+4 --> 27
+5 --> 43
+6 --> Empty
+7 --> 13
+8 --> 37
+9 --> Empty
+
+Test Cases:
+
+Test Case 1:
+
+Input:
+23 43 13
+
+Output:
+Index 3 --> 23
+Index 4 --> 43
+Index 7 --> 13
+
+Test Case 2:
+
+Input:
+10 20 30
+
+Output:
+Index 0 --> 10
+Index 1 --> 20
+Index 4 --> 30
+
+Test Case 3:
+
+Input:
+5 15 25
+
+Output:
+Index 5 --> 5
+Index 6 --> 15
+Index 9 --> 25
+
+Time Complexity:
+
+Best Case: O(1)
+
+Worst Case: O(n), where n is the number of elements in the hash table.
+
+Space Complexity:
+
+O(1) auxiliary space, excluding the fixed-size hash table.

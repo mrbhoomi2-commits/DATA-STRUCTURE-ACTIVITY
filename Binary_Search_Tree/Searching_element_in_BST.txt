@@ -1,0 +1,73 @@
+
+1. PROBLEM STATEMENT:
+
+Write a C program to create a Binary Search Tree (BST) and search for a given element in it. If the element is present, display that it is found; otherwise, display that it is not found.
+
+2. ALGORITHM:
+
+Step 1: Start.
+Step 2: Create a binary search tree node structure containing data, left pointer, and right pointer.
+Step 3: Read the number of nodes.
+Step 4: Read the elements and insert them into the BST.
+Step 5: Read the element to be searched.
+Step 6: If the root is NULL or the element matches the root data, return the root.
+Step 7: If the search element is smaller than the root data, search in the left subtree.
+Step 8: If the search element is greater than the root data, search in the right subtree.
+Step 9: Repeat until the element is found or the tree becomes NULL.
+Step 10: If the element is found, display "Element found in BST".
+Step 11: Otherwise, display "Element not found in BST".
+Step 12: Stop.
+
+3. SAMPLE INPUT:
+
+Enter number of nodes: 5
+Enter BST elements: 50 30 70 20 40
+Enter element to search: 40
+
+4. SAMPLE OUTPUT:
+
+Element 40 found in BST
+
+5. TEST CASES:
+
+Test Case 1: Element Present
+
+Input:
+Number of nodes: 5
+Elements: 50 30 70 20 40
+Search element: 40
+
+Expected Output:
+Element 40 found in BST
+
+Test Case 2: Element Not Present
+
+Input:
+Number of nodes: 5
+Elements: 50 30 70 20 40
+Search element: 90
+
+Expected Output:
+Element 90 not found in BST
+
+Test Case 3: Root Element Search
+
+Input:
+Number of nodes: 5
+Elements: 50 30 70 20 40
+Search element: 50
+
+Expected Output:
+Element 50 found in BST
+
+6. TIME COMPLEXITY:
+
+Best Case: O(1) - When the element is found at the root.
+
+Average Case: O(log n) - For a balanced BST.
+
+Worst Case: O(n) - When the BST is skewed.
+
+7. SPACE COMPLEXITY:
+
+O(h) - Due to recursive function calls, where h is the height of the BST.

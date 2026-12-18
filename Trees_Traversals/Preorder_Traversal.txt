@@ -1,0 +1,62 @@
+
+Problem Statement:
+
+Write a C program to perform preorder traversal of a binary tree.
+
+Algorithm:
+
+1. Start.
+2. Create a binary tree with nodes.
+3. Check whether the current node is NULL.
+4. If it is not NULL, visit and print the current node.
+5. Traverse the left subtree recursively.
+6. Traverse the right subtree recursively.
+7. Repeat the process until all nodes are visited.
+8. Stop.
+
+Sample Input:
+
+Binary tree nodes:
+        1
+       / \
+      2   3
+     / \
+    4   5
+
+Sample Output:
+
+Preorder Traversal: 1 2 4 5 3
+
+Test Cases:
+
+Test Case 1:
+
+Input:
+Binary tree: 1, 2, 3
+
+Output:
+1 2 3
+
+Test Case 2:
+
+Input:
+Binary tree: 1, 2, 3, 4, 5
+
+Output:
+1 2 4 5 3
+
+Test Case 3:
+
+Input:
+Binary tree: 10, 20, 30
+
+Output:
+10 20 30
+
+Time Complexity:
+
+O(n), where n is the number of nodes in the binary tree.
+
+Space Complexity:
+
+O(h), where h is the height of the binary tree, due to the recursion stack.

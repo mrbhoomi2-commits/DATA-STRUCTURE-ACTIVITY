@@ -1,0 +1,70 @@
+
+1. PROBLEM STATEMENT:
+
+Write a C program to implement a circular queue using an array. Perform insertion (Enqueue), deletion (Dequeue), and display operations. Check the overflow and underflow conditions of the circular queue.
+
+2. ALGORITHM:
+
+Step 1: Start.
+Step 2: Initialize front = -1 and rear = -1.
+Step 3: Create an array to store queue elements.
+Step 4: Display the menu with Enqueue, Dequeue, Display, and Exit operations.
+Step 5: For Enqueue, check whether the queue is full.
+Step 6: If the queue is full, display Queue Overflow.
+Step 7: Otherwise, insert the element and update rear using (rear + 1) % MAX.
+Step 8: For Dequeue, check whether the queue is empty.
+Step 9: If the queue is empty, display Queue Underflow.
+Step 10: Otherwise, delete the front element and update front.
+Step 11: If front and rear are equal, set both to -1.
+Step 12: For Display, print all elements from front to rear.
+Step 13: Repeat until the user selects Exit.
+Step 14: Stop.
+
+3. SAMPLE INPUT:
+
+1
+10
+1
+20
+1
+30
+3
+2
+3
+4
+
+4. SAMPLE OUTPUT:
+
+Circular Queue elements: 10 20 30
+Deleted element: 10
+Circular Queue elements: 20 30
+
+5. TEST CASES:
+
+Test Case 1: Insertion
+
+Input: 1, 10, 1, 20, 3
+Expected Output: Circular Queue elements: 10 20
+
+Test Case 2: Deletion
+
+Input: 1, 10, 1, 20, 2, 3
+Expected Output:
+Deleted element: 10
+Circular Queue elements: 20
+
+Test Case 3: Queue Overflow
+
+Input: Insert 10, 20, 30, 40, 50 and then insert 60.
+
+Expected Output: Queue Overflow
+
+6. TIME COMPLEXITY:
+
+Enqueue: O(1)
+Dequeue: O(1)
+Display: O(n)
+
+7. SPACE COMPLEXITY:
+
+O(n) - The array requires memory proportional to the maximum queue size.

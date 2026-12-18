@@ -1,0 +1,78 @@
+
+Problem Statement:
+
+Write a C program to perform Depth First Search (DFS) traversal of a graph using an adjacency matrix and recursion.
+
+Algorithm:
+
+1. Start.
+2. Read the number of vertices.
+3. Read the adjacency matrix of the graph.
+4. Read the starting vertex.
+5. Mark the starting vertex as visited.
+6. Print the current vertex.
+7. Check all adjacent vertices.
+8. If an adjacent vertex is not visited, recursively call DFS for that vertex.
+9. Repeat until all reachable vertices are visited.
+10. Stop.
+
+Sample Input:
+
+Enter number of vertices: 4
+
+Enter adjacency matrix:
+0 1 1 0
+1 0 0 1
+1 0 0 1
+0 1 1 0
+
+Enter starting vertex: 0
+
+Sample Output:
+
+DFS Traversal: 0 1 3 2
+
+Test Cases:
+
+Test Case 1:
+
+Input:
+Number of vertices: 4
+Starting vertex: 0
+
+Output:
+0 1 3 2
+
+Test Case 2:
+
+Input:
+Number of vertices: 3
+Adjacency matrix:
+0 1 0
+1 0 1
+0 1 0
+Starting vertex: 0
+
+Output:
+0 1 2
+
+Test Case 3:
+
+Input:
+Number of vertices: 3
+Adjacency matrix:
+0 1 0
+1 0 0
+0 0 0
+Starting vertex: 0
+
+Output:
+0 1
+
+Time Complexity:
+
+O(V²), where V is the number of vertices, when an adjacency matrix is used.
+
+Space Complexity:
+
+O(V²) for the adjacency matrix and O(V) for the visited array and recursion stack.
